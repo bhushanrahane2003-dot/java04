@@ -3,6 +3,7 @@ package com.example.crudapplication.service;
 import com.example.crudapplication.entity.EmployeeAttendance;
 import com.example.crudapplication.exception.ResourceNotFoundException;
 import com.example.crudapplication.repository.EmployeeAttendanceRepository;
+import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -29,7 +30,9 @@ public class EmployeeAttendanceService {
 
     @Transactional(readOnly = true)
     public List<EmployeeAttendance> getAllAttendance() {
-        return attendanceRepository.findAll();
+        return attendanceRepository.findAll(
+                Sort.by(Sort.Direction.DESC, "attendanceDate")
+                        .and(Sort.by(Sort.Direction.DESC, "attendanceId")));
     }
 
     @Transactional(readOnly = true)
