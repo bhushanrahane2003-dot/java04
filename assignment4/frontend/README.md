@@ -5,7 +5,7 @@ React JS + Vite + Tailwind CSS frontend integrated with the Spring Boot REST API
 ## Folder Structure
 
 ```
-frontend/
+assignment4/frontend/
 ├── index.html
 ├── package.json
 ├── postcss.config.js
