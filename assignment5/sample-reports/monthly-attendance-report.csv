@@ -1,0 +1,4 @@
+Attendance ID,Employee ID,Employee Name,Department,Date,Day,Check-in,Check-out,Working Hours,Status,Late Check-in,Early Check-out,Remarks
+9,EMP951,Assignment5 Tester,Engineering,2026-12-21,Monday,09:15,13:30,4.25,Half-Day,No,No,Updated to Half-Day
+5,EMP002,bhushan Rahane,Engineering,2026-12-02,Wednesday,09:15,18:05,8.83,Present,No,No,On time
+4,EMP001,Aarav Sharma,Engineering,2026-12-02,Wednesday,09:15,13:30,4.25,Half-Day,No,No,Left early for medical appointment

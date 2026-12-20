@@ -11,10 +11,15 @@ springboot project/
 ├── 03-exception-handling/         # Exception handling & custom checked/unchecked exceptions
 ├── CrudApplication/               # Spring Boot 3.5.7 REST API + Spring Data JPA + PostgreSQL
 │   ├── pom.xml
-│   ├── Employee_Attendance_CRUD.postman_collection.json
 │   └── src/
-└── assignment4/                   # Programming Assignment 4: React JS + Tailwind CSS Frontend
+├── assignment4/                   # Programming Assignment 4: React JS + Tailwind CSS Frontend
+│   ├── README.md
+│   └── frontend/
+└── assignment5/                   # Programming Assignment 5: Advanced Attendance & Analytics
     ├── README.md
+    ├── API_DOCUMENTATION.md
+    ├── DATABASE_SCHEMA.md
+    ├── sample-reports/
     └── frontend/
 ```
 
