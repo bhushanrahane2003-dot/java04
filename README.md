@@ -1,4 +1,3 @@
-# Java & Spring Boot Assignments — Employee Attendance Management System
 
 Complete repository containing core Java programming assignments alongside the full-stack **Employee Attendance Management System** built with **Spring Boot**, **PostgreSQL**, **React JS (Vite)**, and **Tailwind CSS**.
 
